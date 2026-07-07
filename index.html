@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chowang Massage | ร้านนวดเพื่อสุขภาพ</title>
+    <!-- Premium Google Fonts: Playfair Display for headers, Prompt for Thai body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <h1>CHOWANG</h1>
+                <span>MASSAGE</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home" class="lang-text" data-en="Home" data-th="หน้าแรก">Home</a>
+                <a href="#menu" class="lang-text" data-en="Menu" data-th="เมนู">Menu</a>
+                <a href="#packages" class="lang-text" data-en="Packages" data-th="แพ็กเกจ">Packages</a>
+                <a href="#booking" class="btn-primary lang-text" data-en="Book Now" data-th="จองคิว">Book Now</a>
+                
+                <div class="lang-switch">
+                    <button id="lang-en" class="active">EN</button>
+                    <span>|</span>
+                    <button id="lang-th">TH</button>
+                </div>
+                
+                <button id="auth-btn" class="btn-outline-small lang-text" data-en="Sign In" data-th="เข้าสู่ระบบ">Sign In</button>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- App Container -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg" id="hero-bg">
+                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Spa Background">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-content">
+                <span class="subtitle reveal lang-text" data-en="Welcome to Premium Comfort" data-th="ความสะดวกสบายระดับพรีเมียม">Welcome to Premium Comfort</span>
+                <h2 class="reveal delay-1 lang-text" data-en="Discover Ultimate Relaxation" data-th="ค้นพบสุดยอดแห่งการผ่อนคลาย">Discover Ultimate Relaxation</h2>
+                <p class="reveal delay-2 lang-text" data-en="Experience the finest Thai massage and spa therapy to rejuvenate your body and mind." data-th="สัมผัสประสบการณ์การนวดและสปาเพื่อฟื้นฟูร่างกายและจิตใจอย่างสมบูรณ์แบบ">Experience the finest Thai massage and spa therapy to rejuvenate your body and mind.</p>
+                <div class="hero-btns reveal delay-3">
+                    <a href="#booking" class="btn-primary lang-text" data-en="Book an Appointment" data-th="นัดหมายเข้ารับบริการ">Book an Appointment</a>
+                    <a href="#menu" class="btn-outline lang-text" data-en="View Menu" data-th="ดูรายการเมนู">View Menu</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Menu Section -->
+        <section id="menu" class="section menu-section">
+            <!-- Decorative Floating Background Icons -->
+            <div class="menu-decor top-left"><i class="fas fa-leaf"></i></div>
+            <div class="menu-decor top-right"><i class="fas fa-seedling"></i></div>
+            <div class="menu-decor bottom-left"><i class="fas fa-spa"></i></div>
+            <div class="menu-decor bottom-right"><i class="fas fa-fan"></i></div>
+
+            <div class="container container-relative">
+                <div class="section-heading text-center reveal">
+                    <span class="sub-heading lang-text" data-en="Chowang Massage" data-th="ร้านนวดโชวัง">Chowang Massage</span>
+                    <h2 class="lang-text" data-en="Massage Menu" data-th="รายการนวดของเรา">Massage Menu</h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="menu-board-container reveal">
+                    <!-- Relaxation Massage -->
+                    <div class="menu-category-board">
+                        <div class="category-header-board">
+                            <h3 class="lang-text" data-en="RELAXATION MASSAGE" data-th="นวดผ่อนคลาย">RELAXATION MASSAGE</h3>
+                            <div class="duration-labels">
+                                <span>60min</span><span>90min</span><span>120min</span>
+                            </div>
+                        </div>
+                        <ul class="menu-list-board">
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-spa"></i></span> Royal Thai Massage <span class="th-name">/ นวดไทย</span></div>
+                                <div class="menu-item-prices"><span class="price-val">300.-</span><span class="price-val">450.-</span><span class="price-val">600.-</span></div>
+                            </li>
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-spa"></i></span> Relaxing Oil Massage <span class="th-name">/ นวดออย</span></div>
+                                <div class="menu-item-prices"><span class="price-val">500.-</span><span class="price-val">750.-</span><span class="price-val">1,000.-</span></div>
+                            </li>
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-spa"></i></span> Aromatherapy Oil Massage <span class="th-name">/ นวดอโรม่า</span></div>
+                                <div class="menu-item-prices"><span class="price-val">600.-</span><span class="price-val">900.-</span><span class="price-val">1,200.-</span></div>
+                            </li>
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-spa"></i></span> Golden Silk Oil Massage <span class="th-name">/ นวดออยทองคำ</span></div>
+                                <div class="menu-item-prices"><span class="price-val">800.-</span><span class="price-val">1,200.-</span><span class="price-val">1,500.-</span></div>
+                            </li>
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-spa"></i></span> Foot Reflexology <span class="th-name">/ นวดเท้า</span></div>
+                                <div class="menu-item-prices"><span class="price-val">300.-</span><span class="price-val">450.-</span><span class="price-val">600.-</span></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Target Relief Massage -->
+                    <div class="menu-category-board">
+                        <div class="category-header-board">
+                            <h3 class="lang-text" data-en="TARGET RELIEF MASSAGE" data-th="นวดบรรเทาเฉพาะจุด">TARGET RELIEF MASSAGE</h3>
+                            <div class="duration-labels">
+                                <span>60min</span><span>90min</span><span>120min</span>
+                            </div>
+                        </div>
+                        <ul class="menu-list-board">
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-leaf"></i></span> Neck & Shoulder Relief <span class="th-name">/ นวด คอ บ่า ไหล่</span></div>
+                                <div class="menu-item-prices"><span class="price-val">400.-</span><span class="price-val">600.-</span><span class="price-val">800.-</span></div>
+                            </li>
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-leaf"></i></span> Foot, Neck & Shoulder Relaxation <span class="th-name">/ นวด เท้า คอ บ่า ไหล่</span></div>
+                                <div class="menu-item-prices"><span class="price-val">400.-</span><span class="price-val">600.-</span><span class="price-val">800.-</span></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Therapeutic Massage -->
+                    <div class="menu-category-board">
+                        <div class="category-header-board">
+                            <h3 class="lang-text" data-en="THERAPEUTIC MASSAGE" data-th="นวดแก้อาการ">THERAPEUTIC MASSAGE</h3>
+                            <div class="duration-labels">
+                                <span>60min</span><span>90min</span><span>120min</span>
+                            </div>
+                        </div>
+                        <ul class="menu-list-board">
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-seedling"></i></span> Office Stress Relief Massage <span class="th-name">/ นวดออฟฟิศซินโดรม</span></div>
+                                <div class="menu-item-prices"><span class="price-val">500.-</span><span class="price-val">750.-</span><span class="price-val">900.-</span></div>
+                            </li>
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-seedling"></i></span> Sports Recovery Massage <span class="th-name">/ นวดสปอร์ต</span></div>
+                                <div class="menu-item-prices"><span class="price-val">700.-</span><span class="price-val">1,000.-</span><span class="price-val">1,300.-</span></div>
+                            </li>
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-seedling"></i></span> Thai Balm Therapy <span class="th-name">/ นวดไทยบาล์ม</span></div>
+                                <div class="menu-item-prices"><span class="price-val">450.-</span><span class="price-val">675.-</span><span class="price-val">900.-</span></div>
+                            </li>
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-seedling"></i></span> Thai Herbal Compress Therapy <span class="th-name">/ นวดประคบสมุนไพร</span></div>
+                                <div class="menu-item-prices"><span class="price-val">-</span><span class="price-val">-</span><span class="price-val">950.-</span></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Body Scrub -->
+                    <div class="menu-category-board">
+                        <div class="category-header-board category-header-single">
+                            <h3 class="lang-text" data-en="BODY SCRUB" data-th="สครับผิว">BODY SCRUB</h3>
+                            <div class="duration-labels">
+                                <span>45min</span>
+                            </div>
+                        </div>
+                        <ul class="menu-list-board">
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-fan"></i></span> Body Scrub <span class="th-name">/ สครับผิว</span></div>
+                                <div class="menu-item-prices"><span class="price-val">600.-</span></div>
+                            </li>
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-fan"></i></span> Pearl Protein Radiance Scrub <span class="th-name">/ สครับโปรตีนไข่มุก</span></div>
+                                <div class="menu-item-prices"><span class="price-val">700.-</span></div>
+                            </li>
+                            <li>
+                                <div class="menu-item-name"><span class="menu-icon"><i class="fas fa-fan"></i></span> 24K Gold Luxury Body Scrub <span class="th-name">/ สครับทองคำ 24K</span></div>
+                                <div class="menu-item-prices"><span class="price-val">800.-</span></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Packages Section -->
+        <section id="packages" class="section packages-section">
+            <div class="container">
+                <div class="section-heading text-center reveal">
+                    <span class="sub-heading lang-text" data-en="Special Offers" data-th="ข้อเสนอพิเศษสุดคุ้ม">Special Offers</span>
+                    <h2 class="lang-text" data-en="Massage Packages" data-th="แพ็กเกจการนวด">Massage Packages</h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="package-grid">
+                    <!-- Package 1 -->
+                    <div class="package-card reveal">
+                        <div class="package-img">
+                            <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Office Reset">
+                            <div class="package-badge">Package 1</div>
+                        </div>
+                        <div class="package-content">
+                            <h3>Office Reset</h3>
+                            <p class="th-desc">นวดคอ บ่า ไหล่ + หลัง</p>
+                            <div class="package-price-box">
+                                <span class="old-price lang-text" data-en="Normal Price 2,500 THB" data-th="จากราคาปกติ 2,500 บาท">จากราคาปกติ 2,500 บาท</span>
+                                <span class="new-price lang-text" data-en="Only 2,000 THB" data-th="เพียง 2,000 บาท">เพียง 2,000 บาท</span>
+                                <span class="frequency lang-text" data-en="For 5 Sessions" data-th="จำนวน 5 ครั้ง">จำนวน 5 ครั้ง</span>
+                                <span class="single-price lang-text" data-en="Single Price 500 THB / 60 min" data-th="ราคาเดี่ยว 500 บาท / 60 min">ราคาเดี่ยว 500 บาท / 60 min</span>
+                            </div>
+                            <p class="target-group lang-text" data-en="Great for: Office workers sitting in front of PC for long hours." data-th="เหมาะกับ: พนักงานออฟฟิศคนทำงานหน้าคอมเป็นเวลานาน">เหมาะกับ: พนักงานออฟฟิศคนทำงานหน้าคอมเป็นเวลานาน</p>
+                            <a href="#booking" class="btn-primary w-100 text-center lang-text package-btn" data-en="Book Package" data-th="จองแพ็กเกจนี้" data-package="Package 1 - Office Reset">Book Package</a>
+                        </div>
+                    </div>
+
+                    <!-- Package 2 -->
+                    <div class="package-card highlighted-package reveal delay-1">
+                        <div class="package-img">
+                            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="After Work Relax">
+                            <div class="package-badge">Package 2</div>
+                        </div>
+                        <div class="package-content">
+                            <h3>After Work Relax</h3>
+                            <p class="th-desc">นวดน้ำมันอโรม่าธรรมชาติ</p>
+                            <div class="package-price-box">
+                                <span class="old-price lang-text" data-en="Normal Price 4,500 THB" data-th="จากราคาปกติ 4,500 บาท">จากราคาปกติ 4,500 บาท</span>
+                                <span class="new-price lang-text" data-en="Only 4,000 THB" data-th="เพียง 4,000 บาท">เพียง 4,000 บาท</span>
+                                <span class="frequency lang-text" data-en="For 5 Sessions" data-th="จำนวน 5 ครั้ง">จำนวน 5 ครั้ง</span>
+                                <span class="single-price lang-text" data-en="Single Price 900 THB / 90 min" data-th="ราคาเดี่ยว 900 บาท / 90 min">ราคาเดี่ยว 900 บาท / 90 min</span>
+                            </div>
+                            <p class="target-group lang-text" data-en="Great for: After work relaxation." data-th="เหมาะกับ: คนที่เลิกงานและต้องการความผ่อนคลาย">เหมาะกับ: คนที่เลิกงานและต้องการความผ่อนคลาย</p>
+                            <a href="#booking" class="btn-primary w-100 text-center lang-text package-btn" data-en="Book Package" data-th="จองแพ็กเกจนี้" data-package="Package 2 - After Work">Book Package</a>
+                        </div>
+                    </div>
+
+                    <!-- Package 3 -->
+                    <div class="package-card reveal delay-2">
+                        <div class="package-img">
+                            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Runner/Fitness Recovery">
+                            <div class="package-badge">Package 3</div>
+                        </div>
+                        <div class="package-content">
+                            <h3>Runner/Fitness Recovery</h3>
+                            <p class="th-desc">นวดกล้ามเนื้อยืดเส้น</p>
+                            <div class="package-price-box">
+                                <span class="old-price lang-text" data-en="Normal Price 5,000 THB" data-th="จากราคาปกติ 5,000 บาท">จากราคาปกติ 5,000 บาท</span>
+                                <span class="new-price lang-text" data-en="Only 4,500 THB" data-th="เพียง 4,500 บาท">เพียง 4,500 บาท</span>
+                                <span class="frequency lang-text" data-en="For 5 Sessions" data-th="จำนวน 5 ครั้ง">จำนวน 5 ครั้ง</span>
+                                <span class="single-price lang-text" data-en="Single Price 1,000 THB / 90 min" data-th="ราคาเดี่ยว 1,000 บาท / 90 min">ราคาเดี่ยว 1,000 บาท / 90 min</span>
+                            </div>
+                            <p class="target-group lang-text" data-en="Great for: Athletes and fitness enthusiasts." data-th="เหมาะกับ: นักกีฬาและสายออกกำลังกาย">เหมาะกับ: นักกีฬาและสายออกกำลังกาย</p>
+                            <a href="#booking" class="btn-primary w-100 text-center lang-text package-btn" data-en="Book Package" data-th="จองแพ็กเกจนี้" data-package="Package 3 - Recovery">Book Package</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking" class="section booking-section">
+            <div class="container">
+                <div class="booking-wrapper">
+                    <div class="booking-info reveal">
+                        <h2 class="lang-text" data-en="Book Your Session" data-th="จองเวลารับบริการ">Book Your Session</h2>
+                        <p class="lang-text" data-en="Select a date and time to reserve your relaxation experience. We are open from 09:00 AM to 12:00 AM daily." data-th="เลือกวันและเวลาที่ท่านสะดวกเพื่อรับประสบการณ์ผ่อนคลาย เปิดบริการทุกวัน 09:00 - 24:00 น.">Select a date and time to reserve your relaxation experience. We are open from 09:00 AM to 12:00 AM daily.</p>
+                        
+                        <div class="contact-card">
+                            <div class="contact-item">
+                                <i class="far fa-clock"></i>
+                                <div>
+                                    <h4 class="lang-text" data-en="Opening Hours" data-th="เวลาเปิดทำการ">Opening Hours</h4>
+                                    <p>Mon - Sun: 09:00 AM - 12:00 AM</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <h4 class="lang-text" data-en="Call Us" data-th="โทรหาเรา">Call Us</h4>
+                                    <p>065-9459898</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="qr-code-box">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/QR_code_for_mobile_English_Wikipedia.svg" alt="Line QR">
+                            <p class="lang-text" data-en="Scan QR code for promotions & news" data-th="สแกนคิวอาร์โค้ด เพื่อติดตามข่าวสารโปรโมชั่นของร้าน">สแกนคิวอาร์โค้ด เพื่อติดตามข่าวสารโปรโมชั่นของร้าน</p>
+                        </div>
+                    </div>
+
+                    <div class="booking-system reveal delay-1">
+                        <div class="date-picker-header">
+                            <button id="prev-btn" class="icon-btn"><i class="fas fa-chevron-left"></i></button>
+                            <h3 id="current-date-display">Select a Date</h3>
+                            <button id="next-btn" class="icon-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <div class="calendar-wrapper">
+                            <div class="calendar-days-header" id="calendar-days-header">
+                                <!-- Populated by JS -->
+                            </div>
+                            <div class="calendar-grid" id="calendar-grid">
+                                <!-- Populated by JS -->
+                            </div>
+                        </div>
+
+                        <div class="time-slots-container">
+                            <h4 class="lang-text" data-en="Available Time Slots" data-th="ช่วงเวลาที่ว่าง">Available Time Slots</h4>
+                            <div class="legend">
+                                <span class="legend-item"><span class="dot available"></span> <span class="lang-text" data-en="Available" data-th="ว่าง">Available</span></span>
+                                <span class="legend-item"><span class="dot booked"></span> <span class="lang-text" data-en="Booked" data-th="จองแล้ว">Booked</span></span>
+                            </div>
+                            <div class="time-grid" id="time-grid">
+                                <!-- Populated by JS -->
+                            </div>
+                        </div>
+
+                        <div class="booking-action" id="booking-action" style="display: none;">
+                            <p><span class="lang-text" data-en="Selected:" data-th="วันที่เลือก:">Selected:</span> <strong id="selected-datetime-label"></strong></p>
+                            
+                            <div class="booking-form-extra">
+                                <div class="input-group">
+                                    <i class="fas fa-phone-alt"></i>
+                                    <input type="tel" id="booking-phone" required class="lang-placeholder" data-ph-en="Your Phone Number" data-ph-th="เบอร์โทรศัพท์ของคุณ">
+                                </div>
+                                <div class="input-group">
+                                    <i class="fas fa-spa"></i>
+                                    <select id="booking-service" class="booking-select">
+                                        <optgroup label="Relaxation Massage / นวดผ่อนคลาย">
+                                            <option value="Royal Thai Massage" class="lang-text" data-en="Royal Thai Massage: 60m(฿300) / 90m(฿450) / 120m(฿600)" data-th="นวดไทย: 60นาที(฿300) / 90นาที(฿450) / 120นาที(฿600)">Royal Thai Massage: 60m ฿300 / 90m ฿450 / 120m ฿600</option>
+                                            <option value="Relaxing Oil Massage" class="lang-text" data-en="Relaxing Oil Massage: 60m(฿500) / 90m(฿750) / 120m(฿1,000)" data-th="นวดออย: 60นาที(฿500) / 90นาที(฿750) / 120นาที(฿1,000)">Relaxing Oil Massage: 60m ฿500 / 90m ฿750 / 120m ฿1,000</option>
+                                            <option value="Aromatherapy Oil Massage" class="lang-text" data-en="Aromatherapy Oil Massage: 60m(฿600) / 90m(฿900) / 120m(฿1,200)" data-th="นวดอโรม่า: 60นาที(฿600) / 90นาที(฿900) / 120นาที(฿1,200)">Aromatherapy Oil Massage: 60m ฿600 / 90m ฿900 / 120m ฿1,200</option>
+                                            <option value="Golden Silk Oil Massage" class="lang-text" data-en="Golden Silk Oil Massage: 60m(฿800) / 90m(฿1,200) / 120m(฿1,500)" data-th="นวดออยทองคำ: 60นาที(฿800) / 90นาที(฿1,200) / 120นาที(฿1,500)">Golden Silk Oil Massage: 60m ฿800 / 90m ฿1,200 / 120m ฿1,500</option>
+                                            <option value="Foot Reflexology" class="lang-text" data-en="Foot Reflexology: 60m(฿300) / 90m(฿450) / 120m(฿600)" data-th="นวดเท้า: 60นาที(฿300) / 90นาที(฿450) / 120นาที(฿600)">Foot Reflexology: 60m ฿300 / 90m ฿450 / 120m ฿600</option>
+                                        </optgroup>
+                                        <optgroup label="Target Relief Massage / นวดบรรเทาเฉพาะจุด">
+                                            <option value="Neck & Shoulder Relief" class="lang-text" data-en="Neck & Shoulder Relief: 60m(฿400) / 90m(฿600) / 120m(฿800)" data-th="นวด คอ บ่า ไหล่: 60นาที(฿400) / 90นาที(฿600) / 120นาที(฿800)">Neck & Shoulder Relief: 60m ฿400 / 90m ฿600 / 120m ฿800</option>
+                                            <option value="Foot, Neck & Shoulder Relaxation" class="lang-text" data-en="Foot, Neck & Shoulder Relaxation: 60m(฿400) / 90m(฿600) / 120m(฿800)" data-th="นวด เท้า คอ บ่า ไหล่: 60นาที(฿400) / 90นาที(฿600) / 120นาที(฿800)">Foot, Neck & Shoulder Relaxation: 60m ฿400 / 90m ฿600 / 120m ฿800</option>
+                                        </optgroup>
+                                        <optgroup label="Therapeutic Massage / นวดแก้อาการ">
+                                            <option value="Office Stress Relief Massage" class="lang-text" data-en="Office Stress Relief Massage: 60m(฿500) / 90m(฿750) / 120m(฿900)" data-th="นวดออฟฟิศซินโดรม: 60นาที(฿500) / 90นาที(฿750) / 120นาที(฿900)">Office Stress Relief Massage: 60m ฿500 / 90m ฿750 / 120m ฿900</option>
+                                            <option value="Sports Recovery Massage" class="lang-text" data-en="Sports Recovery Massage: 60m(฿700) / 90m(฿1,000) / 120m(฿1,300)" data-th="นวดสปอร์ต: 60นาที(฿700) / 90นาที(฿1,000) / 120นาที(฿1,300)">Sports Recovery Massage: 60m ฿700 / 90m ฿1,000 / 120m ฿1,300</option>
+                                            <option value="Thai Balm Therapy" class="lang-text" data-en="Thai Balm Therapy: 60m(฿450) / 90m(฿675) / 120m(฿900)" data-th="นวดไทยบาล์ม: 60นาที(฿450) / 90นาที(฿675) / 120นาที(฿900)">Thai Balm Therapy: 60m ฿450 / 90m ฿675 / 120m ฿900</option>
+                                            <option value="Thai Herbal Compress Therapy" class="lang-text" data-en="Thai Herbal Compress Therapy: 120m(฿950)" data-th="นวดประคบสมุนไพร: 120นาที(฿950)">Thai Herbal Compress Therapy: 120m ฿950</option>
+                                        </optgroup>
+                                        <optgroup label="Body Scrub / สครับผิว (45min)">
+                                            <option value="Body Scrub" class="lang-text" data-en="Body Scrub: 45m(฿600)" data-th="สครับผิว: 45นาที(฿600)">Body Scrub: 45m ฿600</option>
+                                            <option value="Pearl Protein Radiance Scrub" class="lang-text" data-en="Pearl Protein Radiance Scrub: 45m(฿700)" data-th="สครับโปรตีนไข่มุก: 45นาที(฿700)">Pearl Protein Radiance Scrub: 45m ฿700</option>
+                                            <option value="24K Gold Luxury Body Scrub" class="lang-text" data-en="24K Gold Luxury Body Scrub: 45m(฿800)" data-th="สครับทองคำ 24K: 45นาที(฿800)">24K Gold Luxury Body Scrub: 45m ฿800</option>
+                                        </optgroup>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <button id="confirm-booking-btn" class="btn-primary w-100 lang-text" data-en="Confirm Booking" data-th="ยืนยันการจอง">Confirm Booking</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <h3>CHOWANG MASSAGE</h3>
+            <p class="lang-text" data-en="Premium Massage Therapy" data-th="ร้านนวดเพื่อสุขภาพ">ร้านนวดเพื่อสุขภาพ</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61588317771216" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.tiktok.com/@chaowanghyd" target="_blank"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Chowang Massage. All Rights Reserved.</p>
+            <p style="font-size: 0.85em; margin-top: 10px; opacity: 0.6; font-weight: 300;">Created by <span style="font-weight: 500;">Nathan Bilhroheem</span></p>
+        </div>
+    </footer>
+
+    <!-- Auth Modal Overlay -->
+    <div id="auth-modal" class="modal-overlay">
+        <div class="modal-box glassmorphism">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <div class="modal-inner">
+                <div class="modal-toggle">
+                    <button id="toggle-login" class="active lang-text" data-en="Log In" data-th="เข้าสู่ระบบ">Log In</button>
+                    <button id="toggle-signup" class="lang-text" data-en="Sign Up" data-th="สมัครสมาชิก">Sign Up</button>
+                </div>
+                
+                <!-- Login Form -->
+                <form id="login-form" class="auth-form active">
+                    <h3 class="lang-text text-center" style="margin-bottom: 20px; color: var(--color-primary-dark);" data-en="Welcome Back" data-th="ยินดีต้อนรับกลับมา">Welcome Back</h3>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Email" required class="lang-placeholder" data-ph-en="Email Address" data-ph-th="อีเมลของคุณ">
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Password" required class="lang-placeholder" data-ph-en="Password" data-ph-th="รหัสผ่าน">
+                    </div>
+                    <button type="submit" class="btn-primary w-100 lang-text" data-en="Log In" data-th="เข้าสู่ระบบบัญชี">Log In</button>
+                </form>
+
+                <!-- Signup Form -->
+                <form id="signup-form" class="auth-form">
+                    <h3 class="lang-text text-center" style="margin-bottom: 20px; color: var(--color-primary-dark);" data-en="Create an Account" data-th="สร้างบัญชีใหม่">Create an Account</h3>
+                    <div class="input-group">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Full Name" required class="lang-placeholder" data-ph-en="Full Name" data-ph-th="ชื่อ - นามสกุล">
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Email" required class="lang-placeholder" data-ph-en="Email Address" data-ph-th="อีเมลของคุณ">
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Password" required class="lang-placeholder" data-ph-en="Create Password" data-ph-th="สร้างรหัสผ่าน">
+                    </div>
+                    <button type="submit" class="btn-primary w-100 lang-text" data-en="Sign Up Now" data-th="สมัครสมาชิกเลย">Sign Up Now</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js?v=2"></script>
+</body>
+</html>
